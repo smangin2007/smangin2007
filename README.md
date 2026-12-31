@@ -1,36 +1,28 @@
 # Sacha Mangin
 
-Étudiant en 2e année de **BUT Informatique** à l'IUT du Limousin (Limoges), parcours *Réalisation d'applications : conception, développement, validation*.
+Étudiant en 2e année de **BUT Informatique** à l'IUT de Limoges, parcours Réalisation d'applications : conception, développement, validation.
 
-🔎 **Je recherche un stage d'avril à juin 2027** sur Limoges.
+**Je recherche un stage de 8 à 10 semaines en développement backend, fullstack ou frontend, du 5 avril au 11 juin 2027, à Limoges.**
 
-Ce qui me plaît le plus : le **développement backend** et les **bases de données**.
+Ce qui me plaît le plus : le développement backend et les bases de données. Côté web, j'ai appris HTML et CSS, je découvre PHP et JavaScript cette année et j'espère en apprendre davantage en stage.
 
 ## Projets
 
-Réalisés dans le cadre des SAÉ (Situations d'Apprentissage et d'Évaluation) de mon BUT :
+Ce sont les trois projets de mon CV, réalisés en SAÉ (Situation d'Apprentissage et d'Évaluation : un projet noté de l'IUT).
 
-| Projet | En bref | Technologies |
+| Projet | Ce que j'ai fait | Technologies |
 |---|---|---|
-| [Latice](https://github.com/smangin2007/latice) | Jeu de plateau pour 2 à 4 joueurs, développé à trois. J'ai écrit les tests unitaires du modèle. | Java, JUnit 5, JavaFX, Maven |
-| [Ventes de jeux vidéo](https://github.com/smangin2007/ventes-jeux-video-sql) | Base de données conçue à partir d'un CSV brut, puis analyses et graphiques | SQL Server |
-| [SUTOM](https://github.com/smangin2007/sutom-python) | Jeu de lettres en terminal : modes de jeu, niveaux, scores sauvegardés | Python |
+| **SAÉ S2.01** (2026) [Latice, jeu de plateau](https://github.com/smangin2007/latice) | En équipe de 3 : conception orientée objet (diagrammes de classes), écriture de tests unitaires automatisés, suivi du projet sur Git | Java, JUnit 5, Git |
+| **SAÉ S1.04** (2025) [Base de données de ventes de jeux vidéo](https://github.com/smangin2007/ventes-jeux-video-sql) | En binôme : schéma relationnel de 5 tables avec types et contraintes, élimination de la redondance, alimentation depuis un fichier CSV, requêtes d'analyse | SQL Server |
+| **SAÉ S1.01** (2025) [SUTOM, jeu de lettres en terminal](https://github.com/smangin2007/sutom-python) | En binôme : validation des saisies, sauvegarde des scores dans un fichier, code découpé en modules | Python |
 
-## Compétences principaux
+## Compétences
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JUnit 5](https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge)
-<!-- Garder le badge MySQL seulement si tu as utilisé MySQL dans un autre cours. -->
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+- **Langages** : Python, Java et programmation orientée objet, SQL
+- **Bases de données** : SQL Server, PostgreSQL, MySQL
+- **Web** : HTML, CSS, notions de PHP et JavaScript
+- **Outils et méthode** : Git, GitHub, tests unitaires (JUnit 5)
 
-## Contact 📧
+## Contact
 
-Université : sacha.mangin@etu.unilim.fr
-
-Perso : sacha24110@gmail.com
+sacha24110@gmail.com
