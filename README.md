@@ -12,9 +12,9 @@ Ce sont les trois projets de mon CV, réalisés en SAÉ (Situation d'Apprentissa
 
 | Projet | Ce que j'ai fait | Technologies |
 |---|---|---|
-| **SAÉ S2.01** (2026) [Latice, jeu de plateau](https://github.com/smangin2007/latice) | En équipe de 3 : conception orientée objet (diagrammes de classes), écriture de tests unitaires automatisés, suivi du projet sur Git | Java, JUnit 5, Git |
-| **SAÉ S1.04** (2025) [Base de données de ventes de jeux vidéo](https://github.com/smangin2007/ventes-jeux-video-sql) | En binôme : schéma relationnel de 5 tables avec types et contraintes, élimination de la redondance, alimentation depuis un fichier CSV, requêtes d'analyse | SQL Server |
-| **SAÉ S1.01** (2025) [SUTOM, jeu de lettres en terminal](https://github.com/smangin2007/sutom-python) | En binôme : validation des saisies, sauvegarde des scores dans un fichier, code découpé en modules | Python |
+| **SAÉ S2.01** (semestre 2, 2026) [Latice, jeu de plateau](https://github.com/smangin2007/latice) | En équipe de 3 : conception orientée objet (diagrammes de classes), écriture de tests unitaires automatisés, gestion d'erreurs avec des exceptions, suivi du projet sur Git | Java, JUnit 5, Git |
+| **SAÉ S1.04** (semestre 1, 2025) [Base de données de ventes de jeux vidéo](https://github.com/smangin2007/ventes-jeux-video-sql) | En binôme : analyse d'un fichier CSV brut, schéma relationnel de 5 tables avec types et contraintes, élimination de la redondance, alimentation de la base | SQL Server |
+| **SAÉ S1.01** (semestre 1, 2025) [SUTOM, jeu de lettres en terminal](https://github.com/smangin2007/sutom-python) | En binôme : validation des saisies, sauvegarde des scores dans un fichier, code découpé en modules | Python |
 
 ## Compétences
 
