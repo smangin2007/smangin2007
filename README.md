@@ -1,6 +1,6 @@
 # Sacha Mangin
 
-Étudiant en 2e année de **BUT Informatique** à l'IUT de Limoges, parcours Réalisation d'applications : conception, développement, validation.
+Étudiant en 2e année de **BUT Informatique** à l'IUT de Limoges, parcours *Réalisation d'applications : conception, développement, validation*.
 
 **Je recherche un stage de 8 à 10 semaines en développement backend, fullstack ou frontend, du 5 avril au 11 juin 2027, à Limoges.**
 
@@ -18,10 +18,39 @@ Ce sont les trois projets de mon CV, réalisés en SAÉ (Situation d'Apprentissa
 
 ## Compétences
 
-- **Langages** : Python, Java et programmation orientée objet, SQL
-- **Bases de données** : SQL Server, PostgreSQL, MySQL
-- **Web** : HTML, CSS, notions de PHP et JavaScript
-- **Outils et méthode** : Git, GitHub, tests unitaires (JUnit 5)
+<table>
+  <tr>
+    <th align="left">Langages</th>
+    <td>
+      <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/python/python-original.svg" width="28" height="28" alt="" align="center"> Python&nbsp;&nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/java/java-original.svg" width="28" height="28" alt="" align="center"> Java&nbsp;&nbsp;&nbsp;
+    </td>
+  </tr>
+  <tr>
+    <th align="left">SQL et bases de données</th>
+    <td>
+      <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="28" height="28" alt="" align="center"> SQL Server&nbsp;&nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/postgresql/postgresql-original.svg" width="28" height="28" alt="" align="center"> PostgreSQL&nbsp;&nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/mysql/mysql-original.svg" width="28" height="28" alt="" align="center"> MySQL&nbsp;&nbsp;&nbsp;
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Web</th>
+    <td>
+      <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/html5/html5-original.svg" width="28" height="28" alt="" align="center"> HTML&nbsp;&nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/css3/css3-original.svg" width="28" height="28" alt="" align="center"> CSS&nbsp;&nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/php/php-original.svg" width="28" height="28" alt="" align="center"> PHP (notions)&nbsp;&nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/javascript/javascript-original.svg" width="28" height="28" alt="" align="center"> JavaScript (notions)&nbsp;&nbsp;&nbsp;
+    </td>
+  </tr>
+  <tr>
+    <th align="left">Outils</th>
+    <td>
+      <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/git/git-original.svg" width="28" height="28" alt="" align="center"> Git / GitHub&nbsp;&nbsp;&nbsp;
+      <img src="https://raw.githubusercontent.com/devicons/devicon/v2.17.0/icons/junit/junit-original.svg" width="28" height="28" alt="" align="center"> JUnit 5&nbsp;&nbsp;&nbsp;
+    </td>
+  </tr>
+</table>
 
 ## Contact
 
